@@ -1,0 +1,30 @@
+identity:
+  name: "dify-first-plugin-development"
+  author: "simonsim"
+  label:
+    en_US: "dify-first-plugin-development"
+    zh_Hans: "dify-first-plugin-development"
+    pt_BR: "dify-first-plugin-development"
+description:
+  human:
+    en_US: "first dify plugin development"
+    zh_Hans: "first dify plugin development"
+    pt_BR: "first dify plugin development"
+  llm: "first dify plugin development"
+parameters:
+  - name: query
+    type: string
+    required: true
+    label:
+      en_US: Query string
+      zh_Hans: 查询语句
+      pt_BR: Query string
+    human_description:
+      en_US: "first dify plugin development"
+      zh_Hans: "first dify plugin development"
+      pt_BR: "first dify plugin development"
+    llm_description: "first dify plugin development"
+    form: llm
+extra:
+  python:
+    source: tools/dify-first-plugin-development.py

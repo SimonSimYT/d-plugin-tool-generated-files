@@ -1,0 +1,35 @@
+version: 0.0.1
+type: plugin
+author: simonsim
+name: dify-first-plugin-development
+label:
+  en_US: dify-first-plugin-development
+  ja_JP: dify-first-plugin-development
+  zh_Hans: dify-first-plugin-development
+  pt_BR: dify-first-plugin-development
+description:
+  en_US: first dify plugin development
+  ja_JP: first dify plugin development
+  zh_Hans: first dify plugin development
+  pt_BR: first dify plugin development
+icon: icon.svg
+icon_dark: icon-dark.svg
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  tools:
+    - provider/dify-first-plugin-development.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: 0.1.5
+created_at: 2025-08-04T16:39:20.763196+08:00
+privacy: PRIVACY.md
+verified: false
